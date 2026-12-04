@@ -1,6 +1,6 @@
 /*
  * Chapter 3
- * Section  3.8 - 3.16
+ * Section 3.8 - 3.16
  * Exercise 3.23
  * (Geometry: point in a rectangle?) Write a program that prompts the user to enter
  * a point (x, y) and checks whether the point is within the rectangle centered at
